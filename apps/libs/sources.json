@@ -1,0 +1,17 @@
+[
+  {
+    "file": "okhttp-license.txt",
+    "url": "https://raw.githubusercontent.com/square/okhttp/parent-4.12.0/LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "file": "okio-license.txt",
+    "url": "https://raw.githubusercontent.com/square/okio/parent-3.6.0/LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "file": "kotlin-license.txt",
+    "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v1.9.23/license/LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  }
+]
