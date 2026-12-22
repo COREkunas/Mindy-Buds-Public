@@ -1,10 +1,14 @@
 # Mindy Buds
 
+**[Download Android 0.2.22 APK](https://github.com/COREkunas/Mindy-Buds-Public/releases/download/v0.2.22/MindyBuds-0.2.22.apk)** · [Setup and user guide](ANDROID.md) · [Release notes and SHA-256](https://github.com/COREkunas/Mindy-Buds-Public/releases/tag/v0.2.22)
+
+Android 12 or later. The APK includes experimental R018 and Samsung AZD2 firmware. Installing the app does not flash your earbuds. **Flashing or restoring can permanently damage your Buds.** Read the guide and check compatibility before proceeding.
+
 Android 0.2.22, the Windows companion and experimental firmware research for Galaxy Buds4 Pro (SM-R640, R640XXU0AZD2).
 
 The Android app captures both sides of a phone call with compatible R018 firmware. It offers manual Record and Stop controls, optional one-call arming, balanced playback, local recording management and transfer to Forge. English is the default. Lithuanian is available in Settings.
 
-**Record only with agreement from all participants.** Keep recordings and device logs private. This snapshot contains source code and development notes. It excludes recorded calls, signing keys, hardware captures, installers and firmware images.
+**Record only with agreement from all participants.** Keep recordings and device logs private. The source tree contains source code and development notes. It excludes recorded calls, signing keys, hardware captures, installers and firmware images.
 
 ## Project map
 
