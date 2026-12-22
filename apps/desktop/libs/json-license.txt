@@ -1,0 +1,6 @@
+JSON-java 20240303
+Project: https://github.com/stleary/JSON-java
+License declared by the bundled artifact's META-INF/maven/org.json/json/pom.xml:
+Public Domain
+License reference: https://github.com/stleary/JSON-java/blob/master/LICENSE
+The artifact was copied from the owner's existing local Gradle cache.
